@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+venv/
+.venv/
+
+# OS/files
+.DS_Store
+
+# Env/config
+.env
+.python-version
+
+# Databases
+dev.db
+test.db
+
+# Coverage/Reports
+htmlcov/
+.coverage*
+coverage.xml
+
+# Docker
+*.log
+
