@@ -162,6 +162,11 @@ SECTION: Which Database Is Used When?
 - Development (no Postgres available): fallback to SQLite file `sqlite:///./dev.db` so the app still runs.
 - Tables auto-create on first use in all cases.
 
+SECTION: Continuous Integration (GitHub Actions)
+- CI runs on pushes and pull requests via `.github/workflows/ci.yml`.
+- It sets up Python 3.11, installs requirements, and runs `pytest -q`.
+- Note: The workflow will fail until you implement the endpoints covered by tests (only `POST /auth/register` is passing initially). This is intentional for the learning flow.
+
 SECTION: Common Pitfalls
 - Don’t return `hashed_password` anywhere — use response schemas (`UserRead`).
 - Keep SQL out of routers; call services → repositories.
